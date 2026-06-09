@@ -7,25 +7,25 @@ const milestones = [
   {
     date: "First Meeting",
     title: "The Initial Encounter",
-    description: "That moment when the world briefly stopped, and a new story began. I didn't know it then, but my life was about to change forever.",
+    description: "That moment when the world briefly stopped, and a new story began. I didn't know it then, but my life was about to change forever. ❤️",
     image: "/images/WhatsApp Image 2026-06-09 at 01.03.47.jpeg",
   },
   {
     date: "First Conversation",
-    title: "Pixels & Portfolios",
-    description: "Hours vanished as we talked about design, code, and everything in between. The intellectual spark was undeniable.",
+    title: "Infinite Connection",
+    description: "Hours vanished as we talked about design, code, and everything in between. The intellectual spark was undeniable. ✨💖",
     image: "/images/WhatsApp Image 2026-06-09 at 01.15.07 (1).jpeg",
   },
   {
     date: "First Date",
-    title: "The Beginning of Us",
-    description: "Sitting down on my seat starring at nothing and then you walked in. I knew right then that I had to have you.",
+    title: "The Click",
+    description: "Sitting down on my seat starring at nothing and then you walked in. I knew right then that I had to have you. 😍💍",
     image: "/images/WhatsApp Image 2026-06-09 at 01.15.07.jpeg",
   },
   {
     date: "Growth",
     title: "Building Together",
-    description: "Through challenges and triumphs, we've built a foundation of trust, laughter, and mutual inspiration.",
+    description: "Through challenges and triumphs, we've built a foundation of trust, laughter, and mutual inspiration. 🥂💞",
     image: "/images/story-4.png",
   },
 ];

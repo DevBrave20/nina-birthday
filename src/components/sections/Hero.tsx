@@ -1,10 +1,47 @@
 "use client";
 
+import React from "react";
 import { motion } from "framer-motion";
+import { Heart } from "lucide-react";
 
 export default function Hero() {
+  const [mounted, setMounted] = React.useState(false);
+
+  React.useEffect(() => {
+    setMounted(true);
+  }, []);
+
   return (
     <section className="relative h-screen flex flex-col items-center justify-center overflow-hidden">
+      {/* Floating Hearts Decoration */}
+      <div className="absolute inset-0 pointer-events-none z-0">
+        {mounted && [...Array(6)].map((_, i) => (
+          <motion.div
+            key={i}
+            initial={{ opacity: 0, scale: 0 }}
+            animate={{ 
+              opacity: [0, 0.4, 0],
+              scale: [0.5, 1.2, 0.5],
+              y: [0, -100, -200],
+              x: Math.sin(i) * 50
+            }}
+            transition={{
+              duration: 4 + Math.random() * 4,
+              repeat: Infinity,
+              delay: i * 1.5,
+              ease: "easeInOut"
+            }}
+            className="absolute text-gold/20"
+            style={{
+              left: `${15 + Math.random() * 70}%`,
+              bottom: "20%"
+            }}
+          >
+            <Heart size={24 + Math.random() * 40} fill="currentColor" />
+          </motion.div>
+        ))}
+      </div>
+
       {/* Background Ambient Effect */}
       <div className="absolute inset-0 z-0">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/10 rounded-full blur-[120px] animate-pulse" />
